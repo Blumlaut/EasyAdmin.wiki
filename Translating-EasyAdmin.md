@@ -4,7 +4,7 @@ You can Translate EasyAdmin quickly and easily, just copy the en.json in the "la
 
 For french, this would be "fr.json", german "de.json", english "en.json" and so on.
 
-Once you have edited all the entries in your file, add it to the __resource.lua and set the ea_LanguageName convar to what your language (file) is called, then refresh&restart EasyAdmin and the language should appear ingame.
+Once you have edited all the entries in your file, set the ea_LanguageName convar to what your language (file) is called, then refresh&restart EasyAdmin and the language should appear ingame.
 
 Don't forget to put your name up top ;)
 
