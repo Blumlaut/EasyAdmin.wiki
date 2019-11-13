@@ -4,4 +4,9 @@ Here you can read up on how to use EasyAdmin, possible troubleshooting steps and
 
 
 # WIKI IS HERE ---------------------------------------------------->
+<br>
+<br>
+<br>
+<br>
+<br>
 ## Need Help or want to follow my releases? Join the Support Discord: https://discord.gg/UbsYrKx
