@@ -15,6 +15,6 @@ Using EasyAdmin-Web is similar to how it is used from in game, there are a few t
 
 Currently, there is no record of who is using Nucleus, any Kicks, Bans, Unbans, etc will show as "Console".
 
-There may be issues where the player list stops showing incorrectly on certain configurations/servers, if this happens, please get in touch through the Support Discord.
+There may be issues where the player list stops showing correctly on certain configurations/servers, if this happens, please get in touch through the Support Discord.
 
 Banlist Management Requires the "easyadmin.unban" Permission to use, Removed Bans cannot be recovered, so be aware to whom you give this permission.
