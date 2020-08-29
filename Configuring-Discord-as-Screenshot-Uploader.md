@@ -1,6 +1,6 @@
-By Default, wew.wtf is configured as the Standard Image Uploader, as this Service no longer exists an alternative will have to be set, EasyAdmin Supports setting Discord as an Uploader, this will upload the image to a Discord Channel using Webhooks
+By Default, wew.wtf is configured as the standard Image Uploader, as this Service no longer exists an alternative will have to be set, EasyAdmin Supports setting Discord as an Uploader, this will upload the image to a Discord Channel using Webhooks
 
-Configuring the Screenshot Uploader is Easy, Simply paste the following in your Server Config File:
+Configuring the Screenshot Uploader is easy, simply paste the following in your Server Config File:
 
 ```
 setr ea_screenshoturl "https://discordapp.com/api/webhooks/YOUR_WEBHOOK/URL"
