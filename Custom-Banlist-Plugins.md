@@ -1,3 +1,5 @@
+### Note, as of 5.2, this is no longer officially supported, use at your own risk!
+
 From Update 4.5 and onwards, EasyAdmin Supports Custom Banlists ( for example using MySQL ), these can be handled by plugin resources
 
 Once the plugin is installed and added BEFORE EasyAdmin into the server.cfg file, adding
