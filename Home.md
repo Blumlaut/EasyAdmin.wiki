@@ -3,7 +3,7 @@ Welcome to the EasyAdmin wiki!
 Here you can read up on how to use EasyAdmin, possible troubleshooting steps and how to set up the newer versions incase something changes!
 
 ---
--  [Installing EasyAdmin, TL;DR Edition](https://github.com/Bluethefurry/EasyAdmin/wiki/0.-Installing-EasyAdmin,-TL;DR-Edition)
+-  [Installing EasyAdmin](https://github.com/Bluethefurry/EasyAdmin/wiki/0.-Installing-EasyAdmin,-TL;DR-Edition)
     - [EasyAdmin: Web Setup](https://github.com/Bluethefurry/EasyAdmin/wiki/WebAdmin-Features)
 -  [Configuring EasyAdmin](https://github.com/Bluethefurry/EasyAdmin/wiki/1.-Configuring-EasyAdmin)
    - [Custom Banlists](https://github.com/Bluethefurry/EasyAdmin/wiki/Custom-Banlist-Plugins)
