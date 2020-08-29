@@ -14,7 +14,6 @@ Here you can read up on how to use EasyAdmin, possible troubleshooting steps and
    - [Admin Commands](https://github.com/Bluethefurry/EasyAdmin/wiki/List-of-Commands)
 -  [Troubleshooting](https://github.com/Bluethefurry/EasyAdmin/wiki/4.-Troubleshooting)
 - [Translating EasyAdmin](https://github.com/Bluethefurry/EasyAdmin/wiki/Translating-EasyAdmin)
-- [Translating EasyAdmin](https://github.com/Bluethefurry/EasyAdmin/wiki/Translating-EasyAdmin)
 ---
 
 <br>
