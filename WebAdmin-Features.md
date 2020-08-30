@@ -4,7 +4,7 @@ Since EasyAdmin Version 5.1 there is WebAdmin (e.g. Nucleus) Support, this uses 
 
 
 ### Set Up
-EasyAdmin Requires [webadmin-lua](https://github.com/glitchdetector/webadmin-lua) to function, this resource needs to be installed onto the server and added to the server config file before EasyAdmin, additionally, to support editing settings of EasyAdmin while the server is active, wap-settings is required, but optional.
+EasyAdmin *WebAdmin* Requires [webadmin-lua](https://github.com/glitchdetector/webadmin-lua) to function, this resource needs to be installed onto the server and added to the server config file before EasyAdmin, additionally, to support editing settings of EasyAdmin while the server is active, wap-settings is required, but optional.
 
 For Admins to use WebAdmin, they will require to be added through Steam ID and require the `easyadmin.web` Permission, it is granted like any other [Permission](https://github.com/Bluethefurry/EasyAdmin/wiki/2.-Configuring-Permissions) using ACE.
 
