@@ -1,3 +1,5 @@
+# NOTE, THIS PAGE IS OUTDATED, WEBADMIN SUPPORT HAS BEEN DROPPED IN 5.4, DO NOT DOWNGRADE TO USE IT, ITS NO LONGER STABLE.
+
 ## WebAdmin
 Since EasyAdmin Version 5.1 there is WebAdmin (e.g. Nucleus) Support, this uses the "normal" EasyAdmin Permissions.
 
