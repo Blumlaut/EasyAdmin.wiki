@@ -17,3 +17,8 @@ set ea_moderationNotification "https://discordapp.com/api/webhooks/fas4fsa65gs48
 Then just restart your server and kick yourself to see if the notification works correctly.
 If it works correctly, a message detailing the kick should now appear in the discord channel.
 
+
+## Disabling Specific Alerts
+
+See [This Configuration Option](https://github.com/Blumlaut/EasyAdmin/wiki/1.-Configuring-EasyAdmin#ea_excludewebhookfeature)
+
