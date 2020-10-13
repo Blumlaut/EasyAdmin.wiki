@@ -1,6 +1,5 @@
 ## EasyAdmin Wiki
 -  [Installing EasyAdmin](0.-Installing-EasyAdmin,-TL;DR-Edition)
-    - [EasyAdmin: Web Setup](WebAdmin-Features)
 -  [Configuring EasyAdmin](1.-Configuring-EasyAdmin)
    - [Custom Banlists](Custom-Banlist-Plugins)
    - [Webhook Admin Log](Monitoring-Actions-via-Webhook)
