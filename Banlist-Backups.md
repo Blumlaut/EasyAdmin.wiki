@@ -1,4 +1,4 @@
-EasyAdmin, since Version 5.6, automatically creates backup of your banlist in the "backup" folder, inside EasyAdmin, by default, backups are kept for 30 Days before being overwritten by newer Backups, you can change the configuration options for Backups using the following Convars in your Server Config:
+EasyAdmin, since Version 5.6, automatically creates backup of your banlist in the "backup" folder, inside EasyAdmin, by default, Backups are created every 3 Days and kept for 30 Days before being overwritten by newer Backups, you can change the configuration options for Backups using the following Convars in your Server Config:
 
 
 # Creating Backups
