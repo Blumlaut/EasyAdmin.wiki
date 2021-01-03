@@ -12,6 +12,15 @@ ea_maxBackupCount 10 # how many backups should be created, at max.
 
 Backups can also be created manually using the `ea_createBackup` Command.
 
+A recommended config for popular Servers, which bans on an hourly basis, would be:
+
+```
+ea_backupFrequency 6
+ea_maxBackupCount 128
+```
+
+This will create a backup every 6 hours, and keep them for 1 month.
+
 # Loading Backups
 
 EasyAdmin natively supports loading of backup files, you will need to check which banlist file you want to load in the "backups" folder, then use the following command to load it:
