@@ -9,4 +9,5 @@
 -  [Adding Admins](3.-Adding-Admins)
    - [Admin Commands](List-of-Commands)
 -  [Troubleshooting](4.-Troubleshooting)
+-  [Developer Reference](API-Reference)
 - [Translating EasyAdmin](Translating-EasyAdmin)
