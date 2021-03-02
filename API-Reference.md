@@ -15,9 +15,13 @@ TriggerEvent("EasyAdmin:kickPlayer", 1, "being rude")
 Bans a player using the EasyAdmin System + Webhook, expires is in seconds
 
 Arguments:
+
 playerId - the player to ban
+
 reason (optional) - a reason, as a string
+
 expires (optional) - a timeframe in seconds for how long the ban should be
+
 
 
 
