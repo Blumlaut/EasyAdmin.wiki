@@ -48,4 +48,11 @@ Toggles whether a player is muted.
 AddEventHandler('EasyAdmin:kickedPlayer', function(playerId,reason)
 ```
 
-Triggers when a player is kicked through EasyAdmin, this can be either through Warnings or normal Kicks.
+### EasyAdmin:bannedPlayer
+```lua
+AddEventHandler('EasyAdmin:kickedPlayer', function(playerId,reason, expires)
+```
+
+Triggers when a player is banned through EasyAdmin, this can be either through Warnings, normal bans or external bans, "expires" is a unix timestamp.
+
+
