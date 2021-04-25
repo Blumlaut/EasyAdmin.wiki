@@ -1,7 +1,7 @@
 EasyAdmin offers an API to interact with certain EasyAdmin Features from code, below are some Events/Functions which can be used:
 
 
-## Events
+# Triggerable Events
 ### EasyAdmin:kickPlayer(playerId, reason)
 
 Kicks a Player with the EasyAdmin Template + Webhook Notification
@@ -38,3 +38,14 @@ Will take a screenshot of the player's game and upload it to the configured imag
 
 Toggles whether a player is muted.
 
+
+# Listenable Events
+
+## THESE ARE NOT CURRENTLY IMPLEMENTED AND DO NOT DO ANYTHING
+
+### EasyAdmin:kickedPlayer
+```lua
+AddEventHandler('EasyAdmin:kickedPlayer', function(playerId,reason)
+```
+
+Triggers when a player is kicked through EasyAdmin, this can be either through Warnings or normal Kicks.
