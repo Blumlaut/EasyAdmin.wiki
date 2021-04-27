@@ -5,6 +5,7 @@
    - [Custom Banlists](Custom-Banlist-Plugins)
    - [Webhook Admin Log](Monitoring-Actions-via-Webhook)
    - [Discord as Screenshot Uploader](Configuring-Discord-as-Screenshot-Uploader)
+   - [Chat Reminders](https://github.com/Blumlaut/EasyAdmin/wiki/Chat-Reminders)
 -  [Configuring Permissions](2.-Configuring-Permissions)
 -  [Adding Admins](3.-Adding-Admins)
    - [Admin Commands](List-of-Commands)
