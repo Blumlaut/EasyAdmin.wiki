@@ -22,3 +22,10 @@ If it works correctly, a message detailing the kick should now appear in the dis
 
 See [ea_excludeWebhookFeature](https://github.com/Blumlaut/EasyAdmin/wiki/1.-Configuring-EasyAdmin#ea_excludewebhookfeature)
 
+
+## Seperate Webhook Channels
+
+As of 5.81 EasyAdmin Supports 3 different Webhooks which can be used. `ea_moderationNotification` for general Notifications, `ea_reportNotification` for Reports and `ea_detailNotification` for Convar/Settings Changes and Freezing/Spectating Notifications.
+
+These are set the same as ea_moderationNotification, if they are not configured then moderationNotification will be used instead.
+
