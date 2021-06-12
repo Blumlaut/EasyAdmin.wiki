@@ -41,7 +41,6 @@ EasyAdmin has a powerful API with which you can already do lots of things, here 
 | EasyAdmin:SlapPlayer            | playerId,slapAmount                | none               | This Event Slaps a player, taking away HP according to "SlapAmount".                                                                                                                                                   |          |
 | EasyAdmin:TakeScreenshot        | playerId                           | httpResponse       | This Event Takes a screenshot of the player's screen and once successful, triggers `EasyAdmin:TookScreenshot` with the HTTP Response, screenshot-basic is required.                                                    |          |
 | EasyAdmin:unbanPlayer           | banId                              | none               | Unbans a Player according to their Ban Id                                                                                                                                                                              |          |
-| EasyAdmin:mutePlayer   | playerId         | none               | Toggles a Mute on a Player.                                                                                                                                                                                            |          |
-
+| EasyAdmin:mutePlayer   | playerId         | none               | Toggles a Mute on a Player.                                                                                                                                                                                            
 
 
