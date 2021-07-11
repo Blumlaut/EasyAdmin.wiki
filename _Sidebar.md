@@ -6,6 +6,7 @@
    - [Webhook Admin Log](Monitoring-Actions-via-Webhook)
    - [Discord as Screenshot Uploader](Configuring-Discord-as-Screenshot-Uploader)
    - [Chat Reminders](Chat-Reminders)
+   - [Reason Shortcuts](Adding-Shortcuts)
 -  [Configuring Permissions](2.-Configuring-Permissions)
 -  [Adding Admins](3.-Adding-Admins)
    - [Admin Commands](List-of-Commands)
