@@ -1,6 +1,6 @@
 As of EasyAdmin 6.02 there is a feature called "Reason Shortcuts".
 
-These shortcuts can be used to make writing Reasons a lot faster, "Random Deathmatch, please read our rules using /rules" can simply become "rdm", here is an example:
+These shortcuts can be used to make writing reason a lot faster, "Random Deathmatch, please read our rules using /rules" can simply become "rdm", here is an example:
 
 
 |                                   Command                                   | Shortcut |                     Displayed Reason                     |
@@ -11,4 +11,4 @@ These shortcuts can be used to make writing Reasons a lot faster, "Random Deathm
 
 
 
-These Shortcuts work in every "reason" field.
+These shortcuts work in every "reason" field.
