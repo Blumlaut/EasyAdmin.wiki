@@ -2,7 +2,6 @@
 -  [Installing EasyAdmin](0.-Installing-EasyAdmin,-TL;DR-Edition)
 -  [Configuring EasyAdmin](1.-Configuring-EasyAdmin)
    - [Banlist Backups](Banlist-Backups)
-   - [Custom Banlists](Custom-Banlist-Plugins)
    - [Webhook Admin Log](Monitoring-Actions-via-Webhook)
    - [Discord as Screenshot Uploader](Configuring-Discord-as-Screenshot-Uploader)
    - [Chat Reminders](Chat-Reminders)
