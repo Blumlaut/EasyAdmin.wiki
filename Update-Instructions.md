@@ -1,4 +1,4 @@
-This page will outline instructions on how to Update EasyAdmin between Versions
+This page outlines instructions on how to update EasyAdmin between versions.
 
 
 ## Version 5.* -> 6.* and newer
