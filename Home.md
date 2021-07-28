@@ -3,17 +3,23 @@ Welcome to the EasyAdmin wiki!
 Here is an overview of current Wiki Pages:
 
 ---
--  [Installing EasyAdmin](https://github.com/Bluethefurry/EasyAdmin/wiki/0.-Installing-EasyAdmin,-TL;DR-Edition)
-    - [EasyAdmin: Web Setup](https://github.com/Bluethefurry/EasyAdmin/wiki/WebAdmin-Features)
--  [Configuring EasyAdmin](https://github.com/Bluethefurry/EasyAdmin/wiki/1.-Configuring-EasyAdmin)
-   - [Custom Banlists](https://github.com/Bluethefurry/EasyAdmin/wiki/Custom-Banlist-Plugins)
-   - [Discord as Screenshot Uploader](https://github.com/Bluethefurry/EasyAdmin/wiki/Configuring-Discord-as-Screenshot-Uploader)
-   - [Webhook Admin Log](https://github.com/Bluethefurry/EasyAdmin/wiki/Monitoring-Actions-via-Webhook)
--  [Configuring Permissions](https://github.com/Bluethefurry/EasyAdmin/wiki/2.-Configuring-Permissions)
--  [Adding Admins](https://github.com/Bluethefurry/EasyAdmin/wiki/3.-Adding-Admins)
-   - [Admin Commands](https://github.com/Bluethefurry/EasyAdmin/wiki/List-of-Commands)
--  [Troubleshooting](https://github.com/Bluethefurry/EasyAdmin/wiki/4.-Troubleshooting)
-- [Translating EasyAdmin](https://github.com/Bluethefurry/EasyAdmin/wiki/Translating-EasyAdmin)
+## EasyAdmin Wiki
+-  [Installing EasyAdmin](0.-Installing-EasyAdmin,-TL;DR-Edition)
+-  [Configuring EasyAdmin](1.-Configuring-EasyAdmin)
+   - [Banlist Backups](Banlist-Backups)
+   - [Webhook Admin Log](Monitoring-Actions-via-Webhook)
+   - [Discord as Screenshot Uploader](Configuring-Discord-as-Screenshot-Uploader)
+   - [Chat Reminders](Chat-Reminders)
+   - [Reason Shortcuts](Adding-Shortcuts)
+-  [Configuring Permissions](2.-Configuring-Permissions)
+-  [Adding Admins](3.-Adding-Admins)
+   - [Admin Commands](List-of-Commands)
+-  [Updating Instructions](Update-Instructions)
+-  [Troubleshooting](4.-Troubleshooting)
+-  [Developer Reference](API-Reference)
+-  - [Developing Plugins](Developing-Plugins)
+- [Translating EasyAdmin](Translating-EasyAdmin)
+
 ---
 
 <br>
