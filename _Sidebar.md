@@ -9,6 +9,7 @@
 -  [Configuring Permissions](2.-Configuring-Permissions)
 -  [Adding Admins](3.-Adding-Admins)
    - [Admin Commands](List-of-Commands)
+-  [Updating Instructions](Update-Instructions)
 -  [Troubleshooting](4.-Troubleshooting)
 -  [Developer Reference](API-Reference)
 -  - [Developing Plugins](Developing-Plugins)
