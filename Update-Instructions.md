@@ -3,6 +3,44 @@ This page outlines instructions on how to update EasyAdmin between versions.
 
 ## Version 5.* -> 6.* and newer
 
+### Permissions change
+
+Permissions have been changed majorly from 5.* to >6.0, Permissions now have a "category" they belong to, there have also been new permissions added for existing features.
+
+Existing Permissions now have either "player" or "server" as a prefix, here is a list of Permissions as of 6.2.
+
+Important to note is that `manageserver` no longer exists, and `teleport.player` has been renamed to `player.teleport.single`, implying the ability to teleport a single player at once.
+
+```
+player.ban.temporary
+player.ban.permanent
+player.kick
+player.spectate
+player.unban
+player.teleport.single
+player.slap
+player.freeze
+player.screenshot
+player.mute
+player.warn
+player.teleport.everyone
+player.reports.view
+player.reports.process
+server.cleanup.cars
+server.cleanup.props
+server.cleanup.peds
+server.permissions.read
+server.permissions.write
+server.shortcut.add
+server.reminder.add
+server.convars
+server.resources.start
+server.resources.stop
+immune
+anon
+```
+
+
 ### FiveM Keybinds
 
 The ea_MenuButton convar has been changed and now requires a string for a key, as per [this docs entry](https://docs.fivem.net/docs/game-references/input-mapper-parameter-ids/keyboard/), as an example:
