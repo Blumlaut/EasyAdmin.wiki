@@ -5,7 +5,7 @@ This page outlines instructions on how to update EasyAdmin between versions.
 
 ### Permissions change
 
-Permissions have been changed majorly from 5.* to 6.* and above, Permissions now have a "category" they belong to, there have also been new permissions added for existing features.
+Permissions have been changed majorly from 5.* to 6.2 and above, Permissions now have a "category" they belong to, there have also been new permissions added for existing features.
 
 Existing Permissions now have either "player" or "server" as a prefix, here is a list of Permissions as of 6.2, do note that they should all be prefixed with `easyadmin.`
 
