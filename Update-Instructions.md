@@ -7,8 +7,6 @@ This page outlines instructions on how to update EasyAdmin between versions.
 
 Permissions have been changed majorly from 5.* to 6.2 and above, Permissions now have a "category" they belong to, there have also been new permissions added for existing features.
 
-Existing Permissions now have either "player" or "server" as a prefix, here is a list of Permissions as of 6.2, do note that they should all be prefixed with `easyadmin.`
-
 As an example
 
 ```
@@ -20,8 +18,10 @@ has been changed to
 ```
 add_ace group.moderator easyadmin.player.kick allow
 ```
+Existing Permissions now have either "player" or "server" as a prefix, here is a list of Permissions as of 6.2, do note that they should all be prefixed with `easyadmin.`
 
 Important to note is that `manageserver` no longer exists, and `teleport.player` has been renamed to `player.teleport.single`, implying the ability to teleport a single player at once.
+
 
 ```
 player.ban.temporary
