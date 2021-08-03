@@ -30,12 +30,12 @@ player.kick
 player.spectate
 player.unban
 player.teleport.single
+player.teleport.everyone
 player.slap
 player.freeze
 player.screenshot
 player.mute
 player.warn
-player.teleport.everyone
 player.reports.view
 player.reports.process
 server.cleanup.cars
