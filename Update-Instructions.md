@@ -9,6 +9,14 @@ Permissions have been changed majorly from 5.* to 6.* and above, Permissions now
 
 Existing Permissions now have either "player" or "server" as a prefix, here is a list of Permissions as of 6.2, do note that they should all be prefixed with `easyadmin.`
 
+As an example
+
+`add_ace group.moderator easyadmin.kick allow`
+
+has been changed to
+
+`add_ace group.moderator easyadmin.player.kick allow`
+
 Important to note is that `manageserver` no longer exists, and `teleport.player` has been renamed to `player.teleport.single`, implying the ability to teleport a single player at once.
 
 ```
