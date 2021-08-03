@@ -1,7 +1,7 @@
 This page outlines instructions on how to update EasyAdmin between versions.
 
 
-## Version 5.* -> 6.* and newer
+## Version 6.2 and newer
 
 ### Permissions change
 
